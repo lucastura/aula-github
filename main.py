@@ -24,6 +24,8 @@ class calculadora_trigonometrica ():
         return math.tan(x)
 
 class calculadora_exponencial ():
+
+
     def log(x):
         return math.log(x)
     
@@ -35,3 +37,10 @@ class calculadora_exponencial ():
     
     def rais_quadrada(x):
         return math.sqrt(x)
+
+class calculadora_basic ():
+    def truncate(x):
+        return math.trunc(x)
+    
+    def fatorial(x):
+        return math.factorial(x)

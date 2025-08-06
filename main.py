@@ -52,3 +52,10 @@ class calculadora_constantes():
         doispi = math.tau
         infinito = math.inf
         NAN = math.nan
+
+class calculadora_verificacao():
+    def ver_finito(x):
+        return math.isfinite(x)
+    
+    def ver_nan(x):
+        return math.isnan(x)

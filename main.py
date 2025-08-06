@@ -12,5 +12,13 @@ class calculadora ():
     
     def dividir (a,b):
         return a / b
-        
-        
+    
+class calculadora_trigonometrica ():
+    def seno(x):
+        return math.sin(x)
+    
+    def coseo(x):
+        return math.cos(x)
+    
+    def tangente(x):
+        return math.tan(x)

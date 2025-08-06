@@ -44,3 +44,11 @@ class calculadora_basic ():
     
     def fatorial(x):
         return math.factorial(x)
+
+class calculadora_constantes():
+    def constante():
+        Pi = math.pi
+        EULER = math.e
+        doispi = math.tau
+        infinito = math.inf
+        NAN = math.nan

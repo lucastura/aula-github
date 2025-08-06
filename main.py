@@ -22,3 +22,16 @@ class calculadora_trigonometrica ():
     
     def tangente(x):
         return math.tan(x)
+
+class calculadora_exponencial ():
+    def log(x):
+        return math.log(x)
+    
+    def log10(x):
+        return math.log10(x)
+    
+    def log2(x):
+        return math.log2(x)
+    
+    def rais_quadrada(x):
+        return math.sqrt(x)
